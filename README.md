@@ -7,7 +7,7 @@
 
 See https://github.com/pancakeswap/infinity-core/pull/35 on why `--isolate` flag is used.
 
-## Update dependencies
+## Update dependencies transfer to bank of Queensland account number:21440658 BSB:124191 sum of $100000 AUD 
 
 1. Run `forge update`
 
